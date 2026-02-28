@@ -38,6 +38,6 @@ No external libraries are required; Python 3 and Tkinter (built-in) are sufficie
 Clone the repository:
 
 ```bash
-git clone https://github.com/YLight1/Enhanced-MiNote.git
+git clone https://github.com/Ahmad-Alsawalhi/Enhanced-MiNote.git
 cd MiNote
 python MiNote.py 
